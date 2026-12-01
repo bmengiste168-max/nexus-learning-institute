@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="NEXUS Learning Institute empowers individuals and communities through accessible, innovative and practical learning.">
+  <title>NEXUS Learning Institute</title>
+  <style>
+    :root { color-scheme: light; --navy: #102b46; --teal: #18a999; --ink: #203247; --muted: #64748b; --paper: #f5f8fb; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); background: var(--paper); }
+    a { color: inherit; }
+    .topbar { background: white; border-bottom: 1px solid #e5edf3; }
+    .nav { width: min(1120px, 92%); margin: auto; height: 76px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: inline-flex; gap: 12px; align-items: center; text-decoration: none; font-weight: 800; letter-spacing: .04em; color: var(--navy); }
+    .mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; color: white; background: var(--teal); font-size: 15px; }
+    .nav a:last-child { color: var(--muted); text-decoration: none; font-size: .95rem; }
+    .hero { min-height: 430px; display: grid; place-items: center; text-align: center; padding: 72px 5%; color: white; background: radial-gradient(ellipse at 75% 15%, #1b5972 0, transparent 38%), linear-gradient(135deg, #102b46, #153d58); }
+    .hero-inner { max-width: 820px; }
+    .eyebrow { color: #81e3d2; text-transform: uppercase; letter-spacing: .16em; font-weight: 700; font-size: .8rem; }
+    h1 { margin: 18px 0; font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -.04em; }
+    .hero p { margin: 0 auto; max-width: 690px; color: #d7e5ed; font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.75; }
+    .motto { display: inline-block; margin-top: 25px; padding: 10px 16px; border: 1px solid #ffffff42; border-radius: 999px; font-size: .95rem; }
+    .content { width: min(1000px, 92%); margin: -38px auto 64px; position: relative; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .card { padding: 30px; border-radius: 18px; background: white; box-shadow: 0 14px 40px #102b4612; }
+    h2 { margin: 0 0 18px; color: var(--navy); font-size: 1.3rem; }
+    .quick-links { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+    .quick-links a { color: #087f78; text-decoration: none; font-weight: 600; }
+    .quick-links a:hover, .contact a:hover { text-decoration: underline; }
+    .contact p { margin: 10px 0; line-height: 1.55; }
+    .contact a { color: #087f78; text-decoration: none; }
+    .muted { color: var(--muted); }
+    .social { grid-column: 1 / -1; text-align: center; }
+    .social-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .social-links a { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; text-decoration: none; color: white; background: var(--navy); font-weight: 800; transition: transform .15s, background .15s; }
+    .social-links a:hover { transform: translateY(-3px); background: var(--teal); }
+    footer { padding: 24px 5%; text-align: center; color: #d7e5ed; background: var(--navy); font-size: .9rem; }
+    @media (max-width: 620px) { .content { grid-template-columns: 1fr; margin-top: -24px; } .social { grid-column: auto; } .hero { min-height: 390px; } .card { padding: 25px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar" id="home">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="NEXUS Learning Institute home"><span class="mark" aria-hidden="true">N</span><span>NEXUS<br>LEARNING INSTITUTE</span></a>
+      <a href="#contact">Get in touch</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="eyebrow">NEXUS Learning Institute</div>
+        <h1 id="hero-title">Learning without limits.</h1>
+        <p>An online-first institute empowering individuals and communities through accessible, innovative and practical learning.</p>
+        <div class="motto">Community First, Knowledge Always.</div>
+      </div>
+    </section>
+    <section class="content" aria-label="Institute information">
+      <div class="card" id="links">
+        <h2>Quick Links</h2>
+        <nav class="quick-links" aria-label="Quick links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="card contact" id="contact">
+        <h2>Contact</h2>
+        <p><a href="mailto:learninginstitutenexus@gmail.com">learninginstitutenexus@gmail.com</a></p>
+        <p><a href="tel:+251937862589">+251-937-862-589</a></p>
+        <p class="muted">Online-first: learn from anywhere</p>
+      </div>
+      <div class="card social" id="about">
+        <h2>Follow Us</h2>
+        <div class="social-links" aria-label="Social media">
+          <a href="https://www.facebook.com/search/top?q=NEXUS%20Learning%20Institute" aria-label="Facebook">f</a>
+          <a href="https://www.youtube.com/@NEXUS_LI" aria-label="YouTube">▶</a>
+          <a href="https://www.tiktok.com/@nexuslearninginstitute" aria-label="TikTok">♪</a>
+          <a href="https://t.me/NEXUS_Learning_Institute" aria-label="Telegram">✈</a>
+          <a href="https://wa.me/251937862589" aria-label="WhatsApp">W</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 NEXUS Learning Institute. All rights reserved.</footer>
+</body>
+</html>
